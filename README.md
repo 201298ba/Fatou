@@ -3,6 +3,7 @@
 E-PORTFOLIO DE COMPÉTENCES
 
 Langues étrangères | Communication interculturelle | Internationalisation | Gestion de projets
+![Photo de profil](img)
 
 Bienvenue dans mon univers professionnel !
 
